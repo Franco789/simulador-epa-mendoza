@@ -1,84 +1,112 @@
-CORPUS_SEMIOLOGICO_Y_LEGAL = """
-=== 1. SEMIOLOGÍA CLÁSICA Y FENOMENOLOGÍA (AUTORES DE REFERENCIA) ===
+CORPUS_ACADEMICO_Y_LEGAL = """
+=== 1. SEMIOLOGÍA PSIQUIÁTRICA CLÁSICA Y FENOMENOLOGÍA ===
+1. CONCIENCIA Y ATENCIÓN (Henri Ey, Vallejo Ruiloba, Juan Carlos Betta):
+   - Conciencia: Claridad y amplitud del campo vivencial. Cuantitativas: lucidez, obnubilación, sopor, coma. Cualitativas: estado crepuscular, estado oniroide, confusión mental / delirium (desorientación, fluctuación circadiana, perplejidad, alucinaciones visuales/cenestésicas).
+   - Atención (Betta / Vallejo): Euprosexia (normal), hipoprosexia (melancolía, fatiga), aprosexia, hiperprosexia (vigilancia paranoide), paraprosexia (exaltación de la atención espontánea sobre la voluntaria en manía y excitación psicomotriz).
 
-A. CONCIENCIA Y ATENCIÓN (Henri Ey, Vallejo Ruiloba, Juan Carlos Betta):
-- Conciencia: Estructura dinámica de la vida psíquica que permite la apercepción del yo y del mundo. Alteraciones cuantitativas: lucidez, obnubilación, sopor, coma. Alteraciones cualitativas: estado crepuscular (estrechamiento del campo de la conciencia con conservación relativa de automatismos), estado oniroide, confusión mental / delirium (desorientación temporoespacial, perplejidad, fluctuación circadiana, alucinaciones visuales/cenestésicas).
-- Atención (Betta / Vallejo): Euprosexia (normal), hipoprosexia (disminución de la capacidad atentiva, típica en melancolía o fatiga), aprosexia, hiperprosexia (exaltación atentiva), paraprosexia (aumento de la atención espontánea en detrimento de la voluntaria, característica de la excitación psicomotriz y manía).
+2. SENSOPERCEPCIÓN (Carlos Pereyra - "Semiología y Psicopatología de los Procesos de la Esfera Intelectual", Jaspers, Vallejo):
+   - Ilusión: Deformación perceptual de un objeto real presente.
+   - Alucinación verdadera (Pereyra / Jaspers): Percepción sin objeto real con corporeidad, proyección en el espacio objetivo externo, nitidez sensorial e irreductibilidad al juicio. Subtipos: auditivas (fonemas imperativos, comentadores de actos, dialogadas), visuales, cenestésicas, táctiles, olfativas, gustativas.
+   - Pseudoalucinación (Kandinsky-Clérambault / Pereyra): Representación sensorial intensa en el espacio subjetivo interno ("voces dentro de la cabeza", "pensamientos sonorizados"), sin proyección externa pero con vivencia de ajenidad e imposición.
+   - Alucinosis: Fenómeno alucinatorio con crítica conservada (el sujeto reconoce su irrealidad; frecuente en organicidad/tóxicos).
 
-B. SENSOPERCEPCIÓN (Carlos Pereyra - "Semiología y Psicopatología de los Procesos de la Esfera Intelectual", Vallejo, Jaspers):
-- Ilusión: Percepción deformada de un objeto real presente (puede ocurrir por fatiga, afecto intenso o pareidolia).
-- Alucinación verdadera (Pereyra / Ball): Percepción sin objeto real que cumple con los caracteres de Jaspers: corporeidad (objetividad), proyección en el espacio objetivo externo, nitidez sensorial, constancia e irreductibilidad al juicio (juicio de realidad positivo). Subtipos: auditivas (fonemas imperativos, comentadores de actos, dialogadas), visuales, cenestésicas, táctiles (hápticas), olfativas y gustativas.
-- Pseudoalucinación (Kandinsky-Clérambault / Pereyra): Representación sensorial intensa experimentada en el espacio subjetivo interno ("voces dentro de la cabeza", "imágenes impuestas en la mente"), sin proyección espacial externa pero con vivencia de ajenidad e imposición. Fundamental distinguirla de la alucinación verdadera.
-- Alucinosis: Fenómeno alucinatorio (frecuentemente visual o auditivo en organicidad/tóxicos) donde el sujeto conserva la crítica (sabe que lo que percibe no es real).
+3. PENSAMIENTO: CURSO, FORMA Y CONTENIDO (Carlos Pereyra, Kurt Schneider, Ricardo Capponi, Betta):
+   - Curso: Taquipsiquia, fuga de ideas (pérdida de idea directriz, asociaciones por asonancia/contigüidad), bradipsiquia, interceptación del pensamiento (Pereyra: corte súbito e inesperado en medio de una frase dejando la mente en blanco, típico de esquizofrenia; diferenciar del bloqueo inhibido melancólico), disgregación, perseveración, prolijidad.
+   - Contenido:
+     * Idea delirante primaria (Jaspers / Schneider): Juicio patológicamente falseado, apodíctico (certeza absoluta), irreductible e incomprensible psicológicamente (ruptura biográfica). Incluye percepción delirante, ocurrencia delirante y temple delirante (trema de Conrad).
+     * Idea deliroide (secundaria): Comprensible desde un estado afectivo previo (ruina, culpa e indignidad en melancolía; grandiosidad/megalomanía en manía).
+     * Idea sobrevalorada (Wernicke): Convicción de fuerte carga afectiva comprensible biográficamente.
+     * Síntomas de primer rango de Schneider: Robo, inserción y divulgación del pensamiento; vivencias de influencia corporal o volitiva.
 
-C. PENSAMIENTO: CURSO, FORMA Y CONTENIDO (Carlos Pereyra, Kurt Schneider, Ricardo Capponi, Betta):
-- Alteraciones del Curso (velocidad y ritmo):
-  * Taquipsiquia: Aceleración del ritmo asociativo. Su extremo es la fuga de ideas (pérdida de la idea directriz, asociaciones por asonancia o contigüidad, distraibilidad extrema).
-  * Bradipsiquia: Enlentecimiento del flujo ideativo (melancolía, cuadros orgánicos, parkinsonismo).
-  * Interceptación del pensamiento (Pereyra): Interrupción brusca, súbita e inesperada del curso del pensamiento en medio de una frase, dejando la mente en blanco por segundos, tras lo cual el paciente retoma otro tema o el mismo sin recordar qué decía. Signo de alto valor en esquizofrenia (distinguir del bloqueo depresivo por inhibición psicomotriz o de la ausencia epiléptica).
-  * Disgregación / Asociaciones laxas: Pérdida de la idea directriz con ruptura de la lógica interna (paralogismos, neologismos, ensalada de palabras en grado extremo).
-  * Perseveración y prolijidad (circunstancialidad): Dificultad para desprenderse de una idea o exceso de detalles irrelevantes sin perder del todo la meta (típico en organicidad/epilepsia).
-- Alteraciones del Contenido:
-  * Idea delirante primaria (Jaspers / Schneider): Juicio patológicamente falseado, irreductible a la argumentación lógica, apodíctico (certeza subjetiva absoluta) e incomprensible psicológicamente (ruptura biográfica). Incluye: percepción delirante (atribuir un significado anormal, generalmente autorreferencial, a una percepción real), ocurrencia delirante y temple o humor delirante (trema de Conrad).
-  * Idea deliroide (secundaria): Comprensible a partir de un estado afectivo intenso (ej. ideas delirantes de ruina, culpa o hipocondría en la depresión melancólica; ideas megalomaníacas en la manía).
-  * Idea sobrevalorada (Wernicke): Convicción cargada de fuerte tono afectivo, comprensible biográficamente, pero que domina la conducta sin alcanzar la irreductibilidad absoluta del delirio.
-  * Fenómenos de pasividad / influencia (Schneider - síntomas de primer rango): Robo del pensamiento, difusión o divulgación del pensamiento, inserción del pensamiento, vivencias de influencia corporal o volitiva.
+4. AFECTIVIDAD Y PSICOMOTRICIDAD (Vallejo Ruiloba, Betta):
+   - Eutimia, hipertimia (placentera o irritable), hipotimia, timia depresiva profunda (dolor moral, anestesia afectiva), paratimia (discordancia ideoafectiva), ambivalencia afectiva, embotamiento/aplanamiento afectivo, perplejidad.
+   - Psicomotricidad: Normobulia, hipobulia, abulia, hiperbulia improductiva, inquietud, excitación psicomotriz, inhibición psicomotriz, estupor, negativismo, ecopraxia, manierismos.
 
-D. AFECTIVIDAD Y PSICOMOTRICIDAD (Vallejo Ruiloba, Betta):
-- Eutimia, hipertimia (placentera/expansiva o displacentera/irritable), hipotimia, timia depresiva profunda (dolor moral, anestesia afectiva), paratimia (discordancia ideoafectiva), ambivalencia afectiva (Bleuler), labilidad afectiva, aplanamiento o embotamiento afectivo, perplejidad (estado afectivo de extrañeza angustiosa ante la vivencia de cambio del yo o del mundo).
-- Psicomotricidad: Normobulia, hipobulia, abulia, hiperbulia improductiva, inquietud psicomotriz, excitación psicomotriz, inhibición psicomotriz, estupor (melancólico, catatónico, histérico, orgánico), negativismo (pasivo/activo), ecopraxia, estereotipias, manierismos.
+5. JUICIO DE REALIDAD E INSIGHT (Betta / Pereyra):
+   - Juicio: Conservado, insuficiente (déficit intelectual), debilitado (demencias), suspendido (confusión/onirismo) o desviado (núcleo delirante o interferencia afectiva grave).
+   - Insight: Nulo (anosognosia psíquica), parcial o completo.
 
-E. JUICIO DE REALIDAD E INSIGHT (Betta / Pereyra):
-- Juicio de realidad: Conservado, insuficiente (déficit intelectual congénito), debilitado (deterioro demencial), suspendido (confusión mental/estados oníricos) o desviado (interferencia afectiva intensa o núcleo delirante).
-- Insight (Conciencia de enfermedad): Nulo (anosognosia psíquica), parcial o completo.
-
-=== 2. MARCO LEGAL ARGENTINO Y DE MENDOZA ===
-
-A. LEY NACIONAL DE SALUD MENTAL N° 26.657 Y DECRETO REGLAMENTARIO 603/2013:
-- Art. 3 y Art. 5: Presunción de capacidad de todas las personas. La existencia de diagnóstico en el campo de la salud mental no autoriza en ningún caso a presumir riesgo de daño o incapacidad, lo que solo puede deducirse a partir de una evaluación interdisciplinaria de cada situación particular en un momento determinado.
-- Art. 7: Derechos de las personas con padecimiento mental (recibir atención sanitaria y social integral, ser informado de manera adecuada, recibir el tratamiento menos restrictivo de derechos y libertades).
-- Art. 8 y Art. 16: Abordaje interdisciplinario obligatorio (psicología, psiquiatría, trabajo social, enfermería, terapia ocupacional). Para toda internación (voluntaria o involuntaria) se requiere la firma de al menos DOS profesionales del equipo interdisciplinario, siendo obligatoriamente uno de ellos psicólogo o médico psiquiatra.
-- Art. 14 y Art. 20 (Internación Involuntaria): Recurso terapéutico excepcional. Solo procede cuando a criterio del equipo de salud mediare situación de RIESGO CIERTO E INMINENTE para sí o para terceros, y no existan otras alternativas eficaces menos restrictivas.
-- Definición de Riesgo Cierto e Inminente (Decreto 603/2013, Art. 20): "Aquella contingencia o proximidad de un daño que ya es conocido como verdadero, seguro e indubitable que amenace o cause perjuicio a la vida o integridad física de la persona o de terceros". Debe ser actual, verificable y fundamentado en hechos clínicos concretos, no en meras suposiciones diagnósticas.
-- Art. 21: Notificación obligatoria dentro de las 10 horas al Juez competente y al Órgano de Revisión.
-
-B. LEY PROVINCIAL DE MENDOZA N° 8.597 Y RED ASISTENCIAL:
-- Adhesión provincial a la Ley 26.657. Establece la articulación entre hospitales monovalentes en proceso de adecuación (Hospital Dr. Carlos Pereyra, Hospital El Sauce), servicios de salud mental en hospitales generales (Hospital Central, Lagomaggiore, Notti, Perrupato, Schestakow) y Centros de Salud (CAPS) territoriales.
-- Rol esencial del Trabajo Social y Psicología en la externación sustentable, mapeo de redes familiares/comunitarias, gestión de apoyos habitacionales y articulación con la Dirección de Salud Mental y Adicciones de Mendoza.
-
-C. CÓDIGO CIVIL Y COMERCIAL DE LA NACIÓN (Arts. 31, 41 y 42):
-- Reglas generales de restricción a la capacidad y traslado/internación sin consentimiento ante riesgo cierto e inminente.
+=== 2. MARCO LEGAL DE SALUD MENTAL (ARGENTINA Y MENDOZA) ===
+- Ley Nacional N° 26.657 y Decreto Reglamentario 603/2013:
+  * Art. 3 y 5: Presunción de capacidad. El diagnóstico jamás autoriza a presumir riesgo o incapacidad.
+  * Art. 7: Derecho al tratamiento menos restrictivo de derechos y libertades.
+  * Art. 8 y 16: Abordaje interdisciplinario obligatorio (Psiquiatría, Psicología, Trabajo Social, Enfermería). Toda internación exige firma de al menos DOS profesionales de distintas disciplinas (uno obligatoriamente psicólogo o médico psiquiatra).
+  * Art. 14 y 20 (Internación Involuntaria): Recurso excepcional ante RIESGO CIERTO E INMINENTE para sí o terceros, cuando no existan alternativas menos restrictivas.
+  * Decreto 603/13 (Art. 20): Define riesgo cierto e inminente como "aquella contingencia o proximidad de un daño que ya es conocido como verdadero, seguro e indubitable que amenace o cause perjuicio a la vida o integridad física de la persona o de terceros".
+  * Art. 21: Notificación dentro de las 10 horas al Juez y al Órgano de Revisión.
+- Ley Provincial de Mendoza N° 8.597: Adhesión provincial, adecuación de hospitales monovalentes (Hospital Dr. Carlos Pereyra, Hospital El Sauce), servicios en hospitales generales (Central, Lagomaggiore, Notti, Perrupato, Schestakow) y red territorial de CAPS.
+- Código Civil y Comercial de la Nación (Arts. 31, 41 y 42): Reglas de restricción a la capacidad e internación sin consentimiento.
 """
 
-DICCIONARIO_FENOMENOLOGICO = [
+MODULO_PEDAGOGICO_GUIA = [
     {
-        "termino": "Alucinación Verdadera vs. Pseudoalucinación",
-        "autores": "Carlos Pereyra / Kandinsky-Clérambault / Jaspers",
-        "explicacion": "La alucinación verdadera posee corporeidad y proyección en el espacio objetivo externo (el paciente señala de qué pared o ventana proviene la voz). La pseudoalucinación ocurre en el espacio subjetivo interno ('me hablan dentro de la cabeza' o 'me ponen imágenes en la mente'), sin proyección exterior, pero conservando el carácter de ajenidad e imposición.",
-        "analogia": "La alucinación es una radio sonando en la habitación contigua; la pseudoalucinación es un auricular implantado dentro del cráneo."
+        "titulo": "1. Cómo diferenciar Alucinación Verdadera, Pseudoalucinación e Ilusión",
+        "autores": "Carlos Pereyra · Karl Jaspers · Kandinsky-Clérambault",
+        "explicacion": "Para consignar con precisión la sensopercepción en el EPA, debés explorar siempre tres ejes: 1) ¿Hay un objeto real deformado? (Ilusión). 2) ¿Dónde localiza el paciente la voz o imagen? Si la ubica en el espacio objetivo externo ('afuera, detrás de la ventana') con corporeidad, es Alucinación Verdadera. Si la ubica en el espacio subjetivo interno ('adentro de mi cabeza, como un pensamiento que suena') con vivencia de imposición, es Pseudoalucinación.",
+        "analogia": "La alucinación verdadera es una radio encendida en la habitación de al lado; la pseudoalucinación es un auricular implantado dentro del cráneo; la ilusión es confundir un abrigo colgado con un intruso en la oscuridad.",
+        "ejemplo_clinico": "Paciente dice: 'Escucho que me hablan adentro de la frente, no entra por los oídos, me ordenan que no firme nada'. -> Registro correcto en EPA: 'Pseudoalucinaciones auditivas intrapsíquicas de contenido imperativo' (NO escribir simplemente 'alucinaciones auditivas')."
     },
     {
-        "termino": "Interceptación vs. Bloqueo vs. Robo del Pensamiento",
-        "autores": "Carlos Pereyra / Kurt Schneider / Vallejo",
-        "explicacion": "En la interceptación (Pereyra), el curso ideativo se corta súbitamente en medio de una frase sin causa afectiva aparente y luego retoma otro tema. En el bloqueo depresivo hay detención por inhibición psicomotriz intensa con vivencia de esfuerzo. En el robo del pensamiento (Schneider), el paciente atribuye el vacío súbito a una fuerza externa que extrae sus ideas.",
-        "analogia": "En el bloqueo el motor se queda sin fuerza; en la interceptación alguien aprieta 'pausa' de golpe; en el robo alguien abre el capó y se lleva la batería."
+        "titulo": "2. Curso del Pensamiento: Interceptación vs. Bloqueo vs. Robo",
+        "autores": "Carlos Pereyra · Kurt Schneider · Julio Vallejo Ruiloba",
+        "explicacion": "Muchos residentes confunden cualquier pausa en el discurso con un 'bloqueo'. En la Interceptación del pensamiento (Pereyra), el discurso se corta en seco en medio de una frase sin motivo emocional aparente y el paciente queda perplejo, retomando luego otro tema. En el Bloqueo depresivo, el paciente tarda en responder por inhibición psicomotriz y esfuerzo cognitivo. En el Robo del pensamiento (Schneider), el paciente interpreta delirantemente ese corte como una sustracción externa.",
+        "analogia": "En el bloqueo depresivo el auto se queda sin fuerza en una subida; en la interceptación alguien aprieta 'pausa' de golpe; en el robo del pensamiento el paciente siente que alguien abrió el capó y se llevó la batería.",
+        "ejemplo_clinico": "Paciente hablando de su trabajo frena de golpe: 'Estaba armando el circuito y... [silencio de 4 segundos, mirada perpleja] ... ¿qué estaba diciendo? Me lo borraron de nuevo'. -> Registro correcto: 'Interceptación del pensamiento acompañada de vivencia delirante de robo del pensamiento (síntoma de primer rango de Schneider)'."
     },
     {
-        "termino": "Delirio Primario vs. Idea Deliroide",
-        "autores": "Karl Jaspers / Juan Carlos Betta / Vallejo",
-        "explicacion": "El delirio primario (esquizofrenia, paranoia) es psicológicamente incomprensible, irrumpe rompiendo la continuidad biográfica (percepción u ocurrencia delirante). La idea deliroide es secundaria y comprensible desde una alteración previa del estado de ánimo (culpa o ruina en la melancolía; grandiosidad en la manía).",
-        "analogia": "El delirio primario es un meteorito que cae en medio de la biografía; la idea deliroide es una inundación provocada por la tormenta afectiva previa."
+        "titulo": "3. Conciencia vs. Atención en la Guardia General",
+        "autores": "Henri Ey · Juan Carlos Betta",
+        "explicacion": "Error frecuente en guardia: rotular como 'desorientado o confuso' a un paciente maníaco distraído o a un paciente melancólico inhibido. La lucidez de conciencia exige explorar orientación temporoespacial, nivel de vigilancia y ausencia de fluctuación circadiana. Un paciente lúcido puede tener paraprosexia (salta de un estímulo a otro en manía) o hipoprosexia (fatigabilidad atentiva en depresión).",
+        "analogia": "La conciencia es la iluminación general del escenario teatral (si hay niebla, es obnubilación/confusión). La atención es el reflector que apunta a un actor específico (puede moverse frenéticamente —paraprosexia— o tener poca potencia —hipoprosexia—).",
+        "ejemplo_clinico": "Paciente interrumpe la entrevista cada vez que suena un celular en el pasillo o pasa una enfermera, pero sabe exactamente la fecha, dónde está y quién es. -> Registro correcto: 'Vigil, lúcido, orientado globalmente. Paraprosexia marcada (exaltación de la atención espontánea)'."
     },
     {
-        "termino": "Conciencia vs. Atención",
-        "autores": "Henri Ey / Juan Carlos Betta",
-        "explicacion": "La conciencia es la claridad global del campo vivencial (lucidez vs. obnubilación/confusión). La atención es la focalización selectiva dentro de ese campo (euprosexia, hipoprosexia, paraprosexia).",
-        "analogia": "La conciencia es la iluminación general del teatro; la atención es el reflector que apunta a un actor específico."
+        "titulo": "4. Juicio de Realidad vs. Insight (Conciencia de Enfermedad)",
+        "autores": "Juan Carlos Betta · Carlos Pereyra",
+        "explicacion": "Son dos esferas distintas del EPA y deben consignarse por separado. El Juicio de Realidad evalúa la capacidad de discriminar lo real de lo irreal y valorar consecuencias (puede estar desviado por un delirio o suspendido en un cuadro confusional). El Insight evalúa si la persona reconoce que atraviesa un padecimiento psíquico que requiere cuidado.",
+        "analogia": "El Juicio de Realidad es leer correctamente el mapa de la ciudad sin inventar calles; el Insight es mirarse al espejo y reconocer que uno tiene una herida que necesita curación.",
+        "ejemplo_clinico": "Paciente con dependencia alcohólica grave que sabe qué día es, no delira ni alucina, pero afirma 'yo tomo cuando quiero y no necesito ayuda de nadie'. -> Registro correcto: 'Juicio de realidad conservado en lo formal, interferido pragmáticamente; Insight nulo'."
     },
     {
-        "termino": "Riesgo Cierto e Inminente (Art. 20 Ley 26.657)",
-        "autores": "Ley Nacional 26.657 / Decreto 603/13 / Ley Mendoza 8.597",
-        "explicacion": "Contingencia o proximidad de un daño verdadero, seguro e indubitable para sí o terceros, verificable en el momento actual. No basta un diagnóstico grave ni la negativa a tomar medicación si no hay peligro actual concreto ni agotamiento de alternativas menos restrictivas.",
-        "analogia": "La compuerta de emergencia de un dique: solo se cierra cuando la presión amenaza con desbordar hoy mismo, y debe abrirse en cuanto baja el nivel."
+        "titulo": "5. Fundamentación Legal en HSI: Riesgo Cierto e Inminente (Mendoza)",
+        "autores": "Ley Nacional 26.657 (Art. 20) · Decreto 603/13 · Ley Mendoza 8.597",
+        "explicacion": "En la Historia de Salud Integrada (HSI) está prohibido justificar una internación involuntaria con fórmulas vagas como 'paciente psicótico descompensado'. El Decreto 603/13 exige describir hechos clínicos actuales, verificables e indubitables que acrediten proximidad de daño grave para sí o terceros, demostrar que se agotaron instancias menos restrictivas y consignar la firma de dos profesionales de distintas disciplinas (ej. Psiquiatra + Psicólogo o Trabajador Social).",
+        "analogia": "La internación involuntaria es la compuerta de emergencia de un dique: solo se cierra cuando la presión del agua amenaza con romper el muro hoy mismo, y debe abrirse en cuanto baja el riesgo para volver al cauce comunitario.",
+        "ejemplo_clinico": "Redacción modelo en HSI: 'Configura riesgo cierto e inminente para sí (Art. 20 Ley 26.657) evidenciado por ideación autolítica estructurada con plan de precipitación, desesperanza melancólica grave, inanición de 96 hs y ausencia de red de contención inmediata en domicilio'."
+    }
+]
+
+ENTREVISTAS_EJEMPLO_COMENTADAS = [
+    {
+        "titulo": "Ejemplo Modelo A: Cómo explorar un delirio sin confrontar ni validar la irrealidad",
+        "caso_tipo": "Paciente paranoide reticente en guardia",
+        "turnos": [
+            {
+                "rol": "Residente (Error común - Confrontación)",
+                "texto": "Mirá Matías, es imposible que los vecinos te pongan un aparato en el enchufe para leerte la mente, eso es parte de tu enfermedad.",
+                "comentario_docente": "ERROR IATROGÉNICO: Confrontar directamente un delirio primario apodíctico rompe la alianza terapéutica. Para el paciente, su vivencia tiene certeza sensorial absoluta; decirle que es falso lo coloca a usted dentro del bando persecutorio."
+            },
+            {
+                "rol": "Residente (Intervención de Excelencia)",
+                "texto": "Matías, no sé exactamente qué está pasando en ese tablero, pero me queda claro que llevar tres noches sin dormir sintiendo esa presión en la cabeza debe ser agotador. ¿Cómo te venís sintiendo con todo esto?",
+                "comentario_docente": "ACIERTO CLÍNICO: Se valida el afecto real (agotamiento, angustia, insomnio) sin confirmar el contenido delirante ('no sé qué pasa en ese tablero, pero veo lo mal que la estás pasando'). Esto habilita la alianza para ofrecer alivio sintomático."
+            }
+        ]
+    },
+    {
+        "titulo": "Ejemplo Modelo B: Cómo indagar riesgo suicida encubierto en depresión melancólica",
+        "caso_tipo": "Adulta mayor con inhibición psicomotriz y disimulación",
+        "turnos": [
+            {
+                "rol": "Residente (Error común - Pregunta inductiva cerrada)",
+                "texto": "Usted no se quiere matar, ¿no? Porque tiene una sobrina que la quiere mucho.",
+                "comentario_docente": "ERROR TÉCNICO: La formulación negativa ('no se quiere matar, ¿no?') sumada a la inducción moral ('tiene una sobrina') cierra la puerta a que la paciente confiese su ideación suicida por culpa o vergüenza."
+            },
+            {
+                "rol": "Residente (Intervención de Excelencia)",
+                "texto": "Marta, cuando el dolor en el pecho pesa tanto durante tantos días, muchas personas sienten ganas de dormirse y no despertarse más, o empiezan a dejar sus cosas ordenadas como despedida. ¿Te estuvo pasando algo de eso estos días?",
+                "comentario_docente": "ACIERTO CLÍNICO: Normaliza la vivencia para reducir la culpa, explora progresivamente desde el tedio vital hasta actos de cierre ('dejar cosas ordenadas') y permite detectar el riesgo cierto e inminente encubierto."
+            }
+        ]
     }
 ]
